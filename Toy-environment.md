@@ -2,7 +2,7 @@
 The environment simulates the possibility of buying or selling a good. The agent can either have one unit or zero unit of that good. At each transaction with the market, the agent obtains a reward equivalent to the price of the good when selling it and the opposite when buying. In addition, a penalty of 0.5 (negative reward) is added for each transaction.
 
 This example uses the environment defined in Toy_env.py.
-The state of the agent is made up of an history of two punctual observations:
+The state of the agent is made up of a past history of two punctual observations:
 * The price signal
 * Either the agent possesses the good or not (1 or 0)
 
