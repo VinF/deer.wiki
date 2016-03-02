@@ -5,4 +5,7 @@
 * [Two storage devices environment](https://github.com/VinF/General_Deep_Q_RL/wiki/Two-storage-devices-environment)
 
 [Agent](https://github.com/VinF/General_Deep_Q_RL/wiki/Agent)
-* [Controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Learning-Rate-Controller)
+* [Learning rate controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Learning-Rate-Controller)
+* [Epsilon controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Epsilon-Controller)
+* [Discount factor controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Discount-Factor-Controller)
+* [Interleaved test epoch controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Interleaved-Test-Epoch-Controller)
