@@ -1,3 +1,4 @@
+### Description
 The environment simulates the possibility of buying or selling a good. The agent can either have one unit or zero unit of that good. At each transaction with the market, the agent obtains a reward equivalent to the price of the good when selling it and the opposite when buying. In addition, a penalty of 0.5 (negative reward) is added for each transaction.
 
 Two actions are possible for the agent:
@@ -8,17 +9,18 @@ The state of the agent is made up of an history of two punctual observations:
 * The price signal
 * Either the agent possesses the good or not (1 or 0)
 
-The price signal is build following the same rules for the training and the validation environment. That allows the agent to learn a strategy that exploits this successfully.
+The price pattern is made by repeating the following signal plus a random constant between 0 and 3:
+<div align="center">
+<img src="https://github.com/VinF/General_Deep_Q_RL/blob/master/Images/plot_toy_example_signal.png" alt="Toy example"  width="250" />
+</div> 
+The price signal is build following the same rules for the training and the validation environment which allows the agent to learn a strategy that exploits this successfully.
 
-
+### Results
 The first example can be run by using 
 ```
 python run_toy_env
 ```
-This example uses the environment defined in Toy_env.py. It consists in buying or selling goods given a price pattern. The price pattern is made by repeating the following signal plus a random constant between 0 and 3:
-<div align="center">
-<img src="https://github.com/VinF/General_Deep_Q_RL/blob/master/Images/plot_toy_example_signal.png" alt="Toy example"  width="250" />
-</div>
+This example uses the environment defined in Toy_env.py. It consists in buying or selling goods given a price pattern.
 
 After ten epochs, the following graph is obtained:
 <div align="center">
