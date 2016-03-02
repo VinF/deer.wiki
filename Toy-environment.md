@@ -4,9 +4,8 @@ The first example can be run by using
 python run_toy_env
 ```
 This example uses the environment defined in Toy_env.py. It consists in buying or selling goods given a price pattern. The price pattern is made by repeating the following signal plus a random constant between 0 and 3:
-<div align="center">
 ![Toy example](https://github.com/VinF/General_Deep_Q_RL/blob/master/Images/plot_toy_example.png)
-</div>
+
 
 After ten epochs, the following graph is obtained:
 <div align="center">
