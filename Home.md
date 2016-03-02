@@ -16,8 +16,5 @@ Contrary to the original code, this package provides a more general framework wh
 * [Lasagne](http://lasagne.readthedocs.org/en/latest/) ([https://github.com/Lasagne/Lasagne](https://github.com/Lasagne/Lasagne)
 
 
-## How to use it - Examples
-
-
 
 
