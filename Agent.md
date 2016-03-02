@@ -1,11 +1,11 @@
-agent
+The NeuralAgent class wraps up all methods for exploring, training and testing in any given environment. It relies on controllers that will perform all the parts needed for deep reinforcement learning.
 
-Controllers can be attached to an agent using the agent's attach(Controller) method. The order in which controllers 
-are attached matters. Indeed, if controllers C1, C2 and C3 were attached in this order and C1 and C3 both listen to the
-OnEpisodeEnd signal, the OnEpisodeEnd() method of C1 will be called *before* the OnEpisodeEnd() method of C3, whenever 
-an episode ends.
+Controllers are attached to an agent using the agent's attach(Controller) method. 
 
 All controllers inherit from the base Controller class:
+
+The order in which controllers are attached matters. Indeed, if controllers C1, C2 and C3 were attached in this order and C1 and C3 both listen to the OnEpisodeEnd signal, the OnEpisodeEnd() method of C1 will be called *before* the OnEpisodeEnd() method of C3, whenever an episode ends.
+
 
 class Controller(object):
     """A base controller that does nothing when receiving the various signals emitted by an agent. This class should 
