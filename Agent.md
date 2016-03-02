@@ -3,7 +3,7 @@ The NeuralAgent class wraps up all methods for exploring, training and testing i
 Controllers are attached to an agent using the agent.attach(Controller) method. 
 
 All controllers should inherit from the base Controller class (which does nothing when receiving the various signals emitted by an agent). The following methods are defined in this base controller class:
-* __init__(self): Activate the controller.
+* \__init__(self): Activate the controller.
 All controllers inheriting this class should call this method in their own __init()__ using super(self.__class__, self).__init__().
 
 * setActive(self, active):
