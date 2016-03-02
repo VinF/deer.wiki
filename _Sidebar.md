@@ -1,6 +1,5 @@
 [Introduction](https://github.com/VinF/General_Deep_Q_RL/wiki)
 
 Environments
-
-[Toy environment](https://github.com/VinF/General_Deep_Q_RL/wiki/Toy-environment)
-[Two storage devices environment](https://github.com/VinF/General_Deep_Q_RL/wiki/Two-storage-devices-environment)
+* [Toy environment](https://github.com/VinF/General_Deep_Q_RL/wiki/Toy-environment)
+* [Two storage devices environment](https://github.com/VinF/General_Deep_Q_RL/wiki/Two-storage-devices-environment)
