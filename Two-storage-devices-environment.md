@@ -5,14 +5,16 @@ python run_MG_two_storage_devices
 ```
 
 This example uses the environment defined in MG_two_storage_devices_env.py. The agent can either choose to store in the long term storage or take energy out of it while the short term storage handle at best the lack or surplus of energy by discharging itself or charging itself respectively. Whenever the short term storage is empty and cannot handle the net demand a penalty (negative reward) is obtained equal to the value of loss load set to 2euro/kWh.
-Two actions are possible for the agent:
-* Action 0 corresponds to discharging the long-term storage
-* Action 1 corresponds to charging the long-term storage
+
 The state of the agent is made up of an history of two to four punctual observations:
 * Charging state of the short term storage (0 is empty, 1 is full)
 * Production and consumption (0 is no production or consumption, 1 is maximal production or consumption)
 * ( Distance to equinox )
 * ( Predictions of future production : average of the production for the next 24 hours and 48 hours )
+
+Two actions are possible for the agent:
+* Action 0 corresponds to discharging the long-term storage
+* Action 1 corresponds to charging the long-term storage
 
 More information can be found in the paper to be published :
     Efficient decision making in stochastic micro-grids using deep reinforcement learning, Vincent François-Lavet, David Taralla, Raphael Fonteneau, Damien Ernst
