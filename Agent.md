@@ -4,7 +4,7 @@ Controllers are attached to an agent using the agent.attach(Controller) method.
 
 All controllers should inherit from the base Controller class (which does nothing when receiving the various signals emitted by an agent). The following methods are defined in this base controller class:
 * \__init__(self): Activate the controller.
-All controllers inheriting this class should call this method in their own __init()__ using super(self.__class__, self).__init__().
+All controllers inheriting this class should call this method in their own \__init()__ using super(self.\__class__, self).\__init__().
 
 * setActive(self, active):
 Activate or deactivate this controller. A controller should not react to any signal it receives as long as it is deactivated. For instance, if a controller maintains a counter on how many episodes it has seen, this counter should not be updated when this controller is disabled.
