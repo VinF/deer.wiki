@@ -13,3 +13,6 @@ All the Environment that the user want to use should inherit the Environment int
 * inTerminalState(self):
 * observe(self):
 * summarizePerformance(self, mode, test_data_set):
+
+We provide in this framework the following examples on which the user can base its simulations:
+* 
