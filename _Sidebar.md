@@ -6,7 +6,8 @@
 
 [Agent](https://github.com/VinF/General_Deep_Q_RL/wiki/Agent)
 * [Controllers](https://github.com/VinF/General_Deep_Q_RL/wiki/Controllers)
-<!--- * [Learning rate controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Learning-Rate-Controller)
+
+<!-- * [Learning rate controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Learning-Rate-Controller)
 * [Epsilon controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Epsilon-Controller)
 * [Discount factor controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Discount-Factor-Controller)
 * [Interleaved test epoch controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Interleaved-Test-Epoch-Controller)
@@ -23,4 +24,3 @@
 
 ***
 * [FindBestController](https://github.com/VinF/General_Deep_Q_RL/wiki/Find-Best-Controller)
--->
