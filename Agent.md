@@ -1,6 +1,7 @@
-The NeuralAgent class wraps up all methods for exploring, training and testing in any given environment. It relies on controllers that will perform all the parts needed for deep reinforcement learning.
+The NeuralAgent class wraps up all methods for exploring, training and testing in any given environment. that will perform all the parts needed for deep reinforcement learning
 
-Controllers are attached to an agent using the agent.attach(Controller) method. 
+
+It relies on controllers to modify its hyper parameters through time and to decide how the validation/test procedures should happen. Controllers are attached to an agent using the agent.attach(Controller) method. 
 
 All controllers should inherit from the base Controller class (which does nothing when receiving the various signals emitted by an agent). The following methods are defined in this base controller class:
 * \__init__(self): Activate the controller.
