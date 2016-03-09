@@ -1,4 +1,4 @@
-An agent aways lies in a given environment and the agent can take actions on this environment that will change its state. At any time the environment can be observed by the agent. Its in your environment that you will define the shape of your algorithm's input space.
+An agent aways lies in a given environment and the agent can take actions on this environment that will change its state and provide a reward. At any time the environment can be observed by the agent. Its in your environment that you will define the shape of your algorithm's input space.
     
 An environment can be seen as a collection of observable elements, named its *subjects*. Observing the environment at time t thus corresponds to observing each of the subject at time t: your Environment class is the place where you describe these subjects, i.e. the shape of the observations of these subjects. According to the control problem to solve, it might be useful for the agent to not only take action based on the current state of a subject 's' but rather on the last 'n_s' observations of 's', the current one included. Such a memory size (or "batch size") is also defined in your Environment class.
 
