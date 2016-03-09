@@ -4,7 +4,7 @@ An agent sees at any time-step from the environment a collection of observable e
 
 In this framework, we use different "modes" to allow the environment to have different dynamics and/or reward signal. For instance, in training mode, only a part of the dynamics may be available so that it is possible to see how well the agent generalizes to a slightly different one.
 
-All the Environment that the user want to use should inherit the Environment interface that is provided in base_classes.py.
+All the Environment that the user want to use should inherit the Environment interface that is provided in base_classes.py and defines the following methods:
     
 * reset(self, mode):
 * act(self, action, mode):
