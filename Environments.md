@@ -4,15 +4,14 @@ An agent sees at any time-step from the environment a collection of observable e
 
 Different "modes" are used in this framework to allow the environment to have different dynamics and/or reward signal. For instance, in training mode, only a part of the dynamics may be available so that it is possible to see how well the agent generalizes to a slightly different one.
 
-All the Environment that the user want to use should inherit the Environment interface that is provided in base_classes.py and defines the following methods:
+All the Environment that the user wants to use should inherit the Environment interface that is provided in base_classes.py and defines the following methods:
     
-* reset(self, mode):
-* act(self, action, mode):
-* batchDimensions(self):
-* nActions(self):
-* inTerminalState(self):
-* observe(self):
-* summarizePerformance(self, mode, test_data_set):
+* reset(self, mode): Reset the environment and put it in mode [mode].
+* act(self, action, mode): Apply the agent action [action] on the environment.
+* inputDimensions(self): Get the shape of the input space for this environment.
+* nActions(self): Get the number of different actions that can be taken on this environment.
+* inTerminalState(self): Tell whether the environment reached a terminal state after the last transition (i.e. the last transition that occured was terminal).
+* observe(self): Get a punctual observation for each of the elements composing this environment.
 
 We provide in this framework the following examples:
 * [Toy environment](https://github.com/VinF/General_Deep_Q_RL/wiki/Toy-environment)
