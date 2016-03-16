@@ -6,12 +6,12 @@ Different "modes" are used in this framework to allow the environment to have di
 
 All the Environment that the user wants to use should inherit the Environment interface that is provided in base_classes.py and defines the following methods:
     
-* reset(self, mode): Reset the environment and put it in mode [mode].
-* act(self, action, mode): Apply the agent action [action] on the environment.
-* inputDimensions(self): Get the shape of the input space for this environment.
-* nActions(self): Get the number of different actions that can be taken on this environment.
-* inTerminalState(self): Tell whether the environment reached a terminal state after the last transition (i.e. the last transition that occured was terminal).
-* observe(self): Get a punctual observation for each of the elements composing this environment.
+* `reset(self, mode)`: Reset the environment and put it in mode `mode`.
+* `act(self, action, mode)`: Apply the agent action `action `on the environment.
+* `inputDimensions(self)`: Get the shape of the input space for this environment.
+* `nActions(self)`: Get the number of different actions that can be taken on this environment.
+* `inTerminalState(self)`: Tell whether the environment reached a terminal state after the last transition (i.e. the last transition that occured was terminal).
+* `observe(self)`: Get a punctual observation for each of the elements composing this environment.
 
 We provide in this framework the following examples:
 * [Toy environment](https://github.com/VinF/General_Deep_Q_RL/wiki/Toy-environment)
