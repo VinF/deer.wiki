@@ -16,7 +16,7 @@ The price pattern is made by repeating the following signal plus a random consta
 <div align="center">
 <img src="https://github.com/VinF/General_Deep_Q_RL/blob/master/Images/plot_toy_example_signal.png" alt="Toy example"  width="250" />
 </div> 
-The price signal is build following the same rules for the training and the validation environment which allows the agent to learn a strategy that exploits this successfully.
+The price signal is built following the same rules for the training and the validation environments which allows the agent to learn a strategy that exploits this successfully.
 
 ### Results
 This example can be run by using 
