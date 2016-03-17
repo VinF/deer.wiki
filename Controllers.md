@@ -24,7 +24,7 @@ Examples of controllers can be found in the `experiment.base_controllers` module
 ### Attaching controllers to carry an experiment
 Examples of how controllers can be attached to an agent in order to carry an experiment can be found in the launchers of the demo environments, `run_MG_two_storages.py` and `run_toy_env.py`. Let's review `run_MG_two_storages.py` in details to understand how it works.
 
-`
+```
     VALIDATION_MODE = 0
     TEST_MODE = 1
     fname = hash(vars(parameters), hash_name="sha1")
@@ -38,6 +38,6 @@ Examples of how controllers can be attached to an agent in order to carry an exp
     agent.attach(bc.FindBestController(VALIDATION_MODE, unique_fname=fname, testID=TEST_MODE))
     agent.attach(bc.InterleavedTestEpochController(VALIDATION_MODE, parameters.steps_per_test, [0, 1, 2, 3, 4, 7], periodicity=2, summarizeEvery=-1))
     agent.attach(bc.InterleavedTestEpochController(TEST_MODE, parameters.steps_per_test, [0, 1, 2, 3, 4, 6], periodicity=2, summarizeEvery=parameters.period_btw_summary_perfs))
-`
+```
 
 We want to train a deep neural network whenever an action is taken, and evaluate its validation score every epoch using a **validation** set. The goal of the experiment is to find the neural network maximizing the validation score over all training epochs. We also want to evaluate how well the neural network generalizes to new data (i.e. to a **test** set) so that we can plot a graph at the end showing the evolution of the validation and test scores after every training epoch (and see if we do not overfit the validation data).
