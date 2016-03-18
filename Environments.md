@@ -16,3 +16,4 @@ All the Environment that the user wants to use should inherit the Environment in
 We provide in this framework the following examples:
 * [Toy environment](https://github.com/VinF/General_Deep_Q_RL/wiki/Toy-environment)
 * [Two storage devices environment](https://github.com/VinF/General_Deep_Q_RL/wiki/Two-storage-devices-environment)
+* [ATARI environment (ALE)](https://github.com/VinF/General_Deep_Q_RL/wiki/ALE-environment)
