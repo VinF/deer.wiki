@@ -17,6 +17,7 @@ Future extensions include:
 * Add planning (e.g. MCTS based when deterministic environment)
 * Several agents interacting in the same environment
 * ...
+
 Please submit any contribution via pull request
 
 This wiki provides the basic concepts to start using the framework. For details, the user can refer to comments in the code itself and to the different working examples. An API documentation will be made available in the future.
