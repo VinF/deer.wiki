@@ -6,9 +6,8 @@
 * [ATARI environment (ALE)](https://github.com/VinF/General_Deep_Q_RL/wiki/ALE-environment)
 
 [Agent](https://github.com/VinF/General_Deep_Q_RL/wiki/Agent)
-* [Controllers](https://github.com/VinF/General_Deep_Q_RL/wiki/Controllers)
 
-<!-- 
+[Controllers](https://github.com/VinF/General_Deep_Q_RL/wiki/Controllers)
 * [Learning rate controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Learning-Rate-Controller)
 * [Epsilon controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Epsilon-Controller)
 * [Discount factor controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Discount-Factor-Controller)
@@ -16,4 +15,3 @@
 * [Trainer controller](https://github.com/VinF/General_Deep_Q_RL/wiki/Trainer-Controller)
 * [VerboseController](https://github.com/VinF/General_Deep_Q_RL/wiki/Verbose-Controller)
 * [FindBestController](https://github.com/VinF/General_Deep_Q_RL/wiki/Find-Best-Controller) 
--->
