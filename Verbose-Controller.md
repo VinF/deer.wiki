@@ -1,5 +1,5 @@
 ### Synopsis
-A controller that print various agent information periodically:
+A controller that prints various agent information periodically:
 * Count of passed [evaluateOn]
 * Agent current learning rate
 * Agent current discount factor
