@@ -1,6 +1,7 @@
+### Synopsis
 A controller that modifies the learning rate periodically upon epochs end.
-
-Parameters:
+***
+### Parameters
 * initialLearningRate [number] - The learning rate upon agent start
 * learningRateDecay [number] - The factor by which the previous learning rate is multiplied every
                 [periodicity] epochs.
