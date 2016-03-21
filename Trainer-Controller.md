@@ -1,5 +1,5 @@
 ### Synopsis
-A controller that make the agent train on its current database periodically.
+A controller that makes the agent train on its current database periodically.
 ***
 ### Parameters
 * evaluateOn [str] - After what type of event the agent shoud be trained periodically. Possible values: 'action', 'episode', 'epoch'. The first training will occur after the first occurence of [evaluateOn].
