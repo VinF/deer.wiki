@@ -15,3 +15,5 @@
 * [TrainerController](https://github.com/VinF/General_Deep_Q_RL/wiki/Trainer-Controller)
 * [VerboseController](https://github.com/VinF/General_Deep_Q_RL/wiki/Verbose-Controller)
 * [FindBestController](https://github.com/VinF/General_Deep_Q_RL/wiki/Find-Best-Controller) 
+
+[Known issues](https://github.com/VinF/General_Deep_Q_RL/wiki/Known-issues)
