@@ -17,4 +17,4 @@ Two actions are possible for the agent:
 * Action 1 corresponds to charging the long-term storage
 
 More information can be found in the paper to be published :
-    Efficient decision making in stochastic micro-grids using deep reinforcement learning, Vincent François-Lavet, David Taralla, Raphael Fonteneau, Damien Ernst
+    Efficient decision making in stochastic micro-grids using deep reinforcement learning, Vincent François-Lavet, David Taralla, Damien Ernst, Raphael Fonteneau
