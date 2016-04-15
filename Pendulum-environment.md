@@ -19,6 +19,8 @@ Secondly, we chose the reward function as `- abs(theta)`: the agent receives 0 w
 ### Results
 Here are the outputs of the agent after respectively 20 and 70 learning epochs, with 1000 steps in each. We clearly see the final success of the agent in controlling the inverted pendulum. 
 
+Note: a MP4 is generated every `PERIOD_BTW_SUMMARY_PERFS` epochs and you need the [FFmpeg](https://www.ffmpeg.org/) library to do so. If you do not want to install this library or to generate the videos, just set `PERIOD_BTW_SUMMARY_PERFS = -1`.
+
 <div align="center">
 <img src="http://vincent.francois-l.be/img_GeneralDeepQRL/output2.gif" alt="Inverted Pendulum"  width="500" />
 <img src="http://vincent.francois-l.be/img_GeneralDeepQRL/output7.gif" alt="Inverted Pendulum"  width="500" />
