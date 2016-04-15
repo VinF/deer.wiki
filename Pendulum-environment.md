@@ -19,12 +19,9 @@ The work is done in `pendulum_env.py`. The main focus is to implement `act(self,
 Secondly, we chose the reward function as `- abs(theta)`: the agent receives 0 when the pole is standing, and a negative reward proportional to the angle otherwise.
 
 ### Results
-Since a GIF is worth a thousand words: 
+Here are the outputs of the agent after respectively 20 and 70 learning epochs, with 1000 steps in each. We clearly see the final success of the agent in controlling the inverted pendulum. 
 
 <div align="center">
-<img src="http://vincent.francois-l.be/img_GeneralDeepQRL/output2.gif" alt="Inverted Pendulum"  width="400" />
-<img src="http://vincent.francois-l.be/img_GeneralDeepQRL/output7.gif" alt="Inverted Pendulum"  width="400" />
+<img src="http://vincent.francois-l.be/img_GeneralDeepQRL/output2.gif" alt="Inverted Pendulum"  width="500" />
+<img src="http://vincent.francois-l.be/img_GeneralDeepQRL/output7.gif" alt="Inverted Pendulum"  width="500" />
 </div> 
-
-
-This is the output of the agent after respectively 20 and 70 learning epochs, with 1000 steps in each. We clearly see the final success of the agent in controlling the inverted pendulum.
