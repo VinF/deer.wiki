@@ -13,8 +13,6 @@ The goal of the agent is to balance the pole above its supporting cart (&theta; 
 * The reward associated to the action chosen by the agent. 
 
 ### Implementation
-Our code is somewhat based on a [C](http://webdocs.cs.ualberta.ca/~sutton/book/code/pole.c) and a [Python](https://github.com/toddsifleet/inverted_pendulum) implementation of the inverted pendulum system. However, the idea here is obviosuly to solve the control problem using our framework.
-
 The work is done in `pendulum_env.py`. The main focus is to implement `act(self, action)` which specifies how the cart-pole system behaves in response to an input action. So first, we transcript the physical laws that rule the motion of the pole and the cart. The simulation timestep of the agent is `DELTA_T = 0.02` second. But we discretize this value even further in `act(self, action)`, in order to obtain dynamics that are closer to the exact differential equations. 
 Secondly, we chose the reward function as `- abs(theta)`: the agent receives 0 when the pole is standing, and a negative reward proportional to the angle otherwise.
 
