@@ -22,8 +22,8 @@ Secondly, we chose the reward function as `- abs(theta)`: the agent receives 0 w
 Since a GIF is worth a thousand words: 
 
 <div align="center">
-<img src="http://vincent.francois-l.be/img_GeneralDeepQRL/output2.gif" alt="Inverted Pendulum"  width="450" />
-<img src="http://vincent.francois-l.be/img_GeneralDeepQRL/output7.gif" alt="Inverted Pendulum"  width="450" />
+<img src="http://vincent.francois-l.be/img_GeneralDeepQRL/output2.gif" alt="Inverted Pendulum"  width="400" />
+<img src="http://vincent.francois-l.be/img_GeneralDeepQRL/output7.gif" alt="Inverted Pendulum"  width="400" />
 </div> 
 
 
