@@ -1,4 +1,3 @@
-#General_Deep_Q_RL
 ## Introduction 
 
 This package provides a general deep Q-learning algorithm. It is based on the original deep Q learning algorithm described in :
