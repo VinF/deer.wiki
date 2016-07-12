@@ -1,3 +1,5 @@
+Full documentation is now available at [http://deer.readthedocs.io](http://deer.readthedocs.io)
+
 ## Introduction 
 
 This package provides a general deep reinforcement Q-learning algorithm. It is based on the original deep Q learning algorithm described in :
